@@ -4,15 +4,19 @@ This file records changes to the SurveyMerge product documentation and the produ
 
 ## Documentation
 
+### 2026-12-24 (update)
+
+- Announced the commercial availability of SurveyMerge 1.0.0 on KaryaKarsa: added a purchase button, the official purchase link, the listed price and package contents.
+
 ### 2026-12-24
 
 - First publication: README, architecture, features and testing documents, screenshots, cover image and demo recording for SurveyMerge 1.0.0.
 
 ## Product releases
 
-### SurveyMerge 1.0.0 (2026-12-24, not yet published for sale)
+### SurveyMerge 1.0.0 (2026-12-24)
 
-First complete release.
+First complete release, published for sale on KaryaKarsa as a one-time purchase at Rp15.000 (150 Kakoin): [karyakarsa.com/Senasann/surveymerge](https://karyakarsa.com/Senasann/surveymerge).
 
 - Multi-file import: CSV (comma, semicolon, tab, pipe; UTF-8, UTF-16, Windows-1252) and XLSX
 - Respondent ID mapping with column suggestions, three matching rules and warnings for IDs damaged at the source

@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://karyakarsa.com/Senasann/surveymerge"><img src="https://img.shields.io/badge/Get%20SurveyMerge-1F6663?style=for-the-badge" alt="Get SurveyMerge on KaryaKarsa"></a>
+</p>
+
+<p align="center">
   <a href="#key-features">Features</a> ·
   <a href="#workflow">Workflow</a> ·
   <a href="#architecture">Architecture</a> ·
@@ -28,7 +32,7 @@ SurveyMerge does that preparation in the browser, on the student's own computer.
 
 The app is a single folder opened directly from disk (`file://`). There is no installer, server, account or network access. The interface and user guide are in Indonesian.
 
-This repository is the official documentation for SurveyMerge, a commercial product by Senasann. The application itself is distributed separately as a paid download, and its source code is not public.
+This repository is the official documentation for SurveyMerge, a commercial product by Senasann. The application is available as a paid download on [KaryaKarsa](https://karyakarsa.com/Senasann/surveymerge), and its source code is not public.
 
 ## The problem
 
@@ -267,9 +271,27 @@ These are future plans and are not available in version 1.0.0.
 
 ## Commercial availability
 
-SurveyMerge is a commercial product released under the **Senasann** brand. Version 1.0.0 is complete and is being prepared for sale as a paid download on KaryaKarsa, an Indonesian creator marketplace. It is **not yet listed**.
+SurveyMerge is a commercial product released under the **Senasann** brand. Version 1.0.0 was released on 24 December 2026 and is available on KaryaKarsa, an Indonesian creator marketplace.
 
-The application source code is private. This repository contains documentation, screenshots and a demo recording only. It is not open source and does not grant any rights to the software. See [LICENSE.md](LICENSE.md).
+**Official purchase page:** [karyakarsa.com/Senasann/surveymerge](https://karyakarsa.com/Senasann/surveymerge)
+
+| | |
+| --- | --- |
+| Listed price | Rp15.000 (150 Kakoin) |
+| Payment | One-time purchase, no subscription |
+| Access | Lifetime access to the purchased product |
+| Delivery | Downloadable ZIP |
+| Requirements | Current Chrome or Edge on a computer; no installation and no internet connection needed to run |
+
+The package contains:
+
+- the SurveyMerge application, which runs entirely offline from the extracted folder;
+- an Indonesian user guide in PDF and HTML;
+- three synthetic practice datasets for beginners, duplicate responses and incomplete responses.
+
+Prices and purchase terms are set on the KaryaKarsa page and may change. That page is the authoritative source.
+
+SurveyMerge is distributed as commercial, closed-source software. The application source code is private. This repository contains documentation, screenshots and a demo recording only. It is not open source and does not grant any rights to the software. See [LICENSE.md](LICENSE.md).
 
 ## AI-assisted development
 
